@@ -1,0 +1,2 @@
+-- Seed data is intentionally empty.
+-- Use service-role backend jobs or Supabase Studio to create test auth users.
